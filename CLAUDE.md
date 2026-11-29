@@ -27,6 +27,7 @@ Current state: feature-complete and merged into `dev`: email + password auth, me
 
 | Path | Covers |
 |---|---|
+| `README.md` | Public GitHub landing page: overview, features, setup, doc index |
 | `AGENTS.md` | Agent / deployment notes, vendored skills |
 | `PROJECT_STRUCTURE.md` | Current file layout |
 | `readme/ARCHITECTURE.md` | Lambdas, request path, data, integrations |
